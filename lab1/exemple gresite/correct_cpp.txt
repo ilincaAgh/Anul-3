@@ -1,0 +1,8 @@
+int main() {
+    float r1, arie, perimetru;
+    int a1;
+    cin >> r1;
+    arie = 3.14 * r1 * r1;
+    perimetru = 2 * 3.14 * r1;
+    cout << arie << perimetru;
+}

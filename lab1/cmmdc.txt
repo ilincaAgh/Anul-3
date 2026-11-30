@@ -1,0 +1,15 @@
+int main() {
+    int a, b, aux;
+    cin >> a >> b;
+    if (a < b) {
+        aux = a + 1;
+        a = b;
+        b = aux;
+    }
+    while (b != 0) {
+        aux = a % b;
+        a = b;
+        b = aux;
+    }
+    cout << a;
+}
