@@ -1,0 +1,9 @@
+int main() {
+    int x, y, rezultat;
+
+    x = 10;
+    y = 5;
+    rezultat = (x + y) * 3 - 2;
+
+    cout << rezultat;
+}
