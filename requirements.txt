@@ -1,0 +1,17 @@
+# Project requirements (Python, C/C++, Flex and Bison).
+#
+# Python:
+# - Python 3.6 or newer (the Python scripts use only the standard library).
+# - No packages need to be installed with pip.
+#
+# C/C++:
+# - A C compiler for the generated Flex/Bison sources (for example GCC/MinGW).
+# - A C++ compiler for the lab1 programs (for example g++ or MSVC).
+#
+# Lexer/parser generators (needed only to regenerate files from .l/.y):
+# - Flex 2.6.4
+# - GNU Bison 3.8.2
+#
+# Generated files such as lex.yy.c, ora.tab.c and parser.tab.c are already
+# present in the repository, so Flex and Bison are not needed just to compile
+# those generated sources.
