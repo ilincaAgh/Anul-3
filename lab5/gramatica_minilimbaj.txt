@@ -1,0 +1,12 @@
+program -> INT MAIN LPAREN RPAREN LBRACE corp RBRACE
+corp -> declaratie declaratii_tail instructiune instructiuni_tail
+declaratii_tail -> declaratie declaratii_tail | ε
+declaratie -> INT ID ids_tail SEMICOLON
+ids_tail -> COMMA ID ids_tail | ε
+instructiuni_tail -> instructiune instructiuni_tail | ε
+instructiune -> CIN RSHIFT ID SEMICOLON | COUT LSHIFT ID SEMICOLON | ID ASSIGN expresie SEMICOLON
+expresie -> termen expresie_tail
+expresie_tail -> PLUS termen expresie_tail | MINUS termen expresie_tail | ε
+termen -> factor termen_tail
+termen_tail -> MUL factor termen_tail | ε
+factor -> ID | CONST | LPAREN expresie RPAREN
