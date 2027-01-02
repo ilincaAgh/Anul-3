@@ -1,0 +1,11 @@
+int main() {
+    int a;
+    int b;
+    int rezultat;
+
+    cin >> a;
+    cin >> b;
+
+    rezultat = a + b * 2;
+    cout << rezultat;
+}

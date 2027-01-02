@@ -1,0 +1,25 @@
+Lexical
+  ID         = litera { litera | cifra | "_" }
+  CONST      = cifra { cifra }
+  Cuvinte rezervate: int main cin cout
+  Operatori:  + - * = >> <<
+  Separatori: ( ) { } ; ,  spatiu tab linie noua
+
+Sintactic (BNF)
+  program              ::= "int" "main" "(" ")" "{" corp_program "}"
+  corp_program         ::= lista_declaratii lista_instructiuni
+  lista_declaratii     ::= declaratie | lista_declaratii declaratie
+  declaratie           ::= "int" lista_identificatori ";"
+  lista_identificatori ::= ID | lista_identificatori "," ID
+  lista_instructiuni   ::= instructiune | lista_instructiuni instructiune
+  instructiune         ::= citire | scriere | atribuire
+  citire               ::= "cin" ">>" ID ";"
+  scriere              ::= "cout" "<<" ID ";"
+  atribuire            ::= ID "=" expresie ";"
+  expresie             ::= expresie "+" termen | expresie "-" termen | termen
+  termen               ::= termen "*" factor | factor
+  factor               ::= ID | CONST | "(" expresie ")"
+
+Semantic
+  - variabilele se declara inainte de folosire, o singura data
+  - fiecare "cout" afiseaza valoarea pe o linie noua
